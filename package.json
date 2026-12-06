@@ -12,7 +12,7 @@
     "credits": "node scripts/gen-credits.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.12.0",
+    "@anthropic-ai/sdk": "^1.16.0",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.0",
     "clsx": "^2.1.1",
